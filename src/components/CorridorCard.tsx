@@ -100,8 +100,8 @@ function CorridorCardBase({ corridor, watched, watchingBusy, onWatch, onHold, ho
   return (
     <article
       className={cn(
-        'group relative flex h-full flex-col overflow-hidden rounded-2xl border bg-surface shadow-panel',
-        closed ? 'border-rule opacity-[0.72]' : 'card-lift border-rule',
+        'group relative flex h-full flex-col overflow-hidden rounded-2xl border border-rule',
+        closed ? 'bg-page' : 'card-lift bg-surface shadow-panel',
       )}
     >
       {/* Header strip */}
@@ -347,8 +347,8 @@ export function CorridorRow({
   return (
     <tr
       className={cn(
-        'group transition-colors duration-200 hover:bg-raised',
-        closed && 'opacity-60',
+        'group transition-colors duration-200',
+        closed ? 'bg-page text-ink-muted' : 'hover:bg-raised',
       )}
     >
       <td className="px-3 py-2.5">
